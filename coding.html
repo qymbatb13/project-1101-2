@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coding Conf 2025</title>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'JetBrains Mono', monospace;
+    }
+
+    body {
+      background-image: url("PHOTO-2026-02-12-11-45-19.jpg");
+      background-size: cover;
+      background-position: center;
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+    }
+    .container {
+      width: 100%;
+      max-width: 520px;
+      padding: 40px 20px;
+      text-align: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    .logo {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 40px;
+      font-weight: 600;
+    }
+
+
+    h1 {
+      font-size: 38px;
+      line-height: 1.2;
+      margin-bottom: 14px;
+    }
+
+    .subtitle {
+      color: #bdb7ff;
+      font-size: 13px;
+      margin-bottom: 40px;
+    }
+
+    .form {
+      border-radius: 18px;
+    }
+
+    .upload {
+      border: 2px dashed rgba(255,255,255,0.2);
+      border-radius: 14px;
+      padding: 24px 10px;
+      margin-bottom: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .upload:hover { border-color: #ff7a68; }
+
+    .upload small {
+      display: block;
+      margin-top: 6px;
+      color: #bdb7ff;
+      font-size: 12px;
+    }
+
+    label {
+      display: block;
+      text-align: left;
+      margin: 18px 0 6px;
+      font-size: 13px;
+      color: #cfcaff;
+    }
+
+    input {
+      width: 100%;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 10px;
+      padding: 12px 14px;
+      color: #fff;
+      outline: none;
+      font-family: inherit;
+    }
+
+    input::placeholder { color: #9c96d4; }
+
+    .btn {
+      width: 100%;
+      margin-top: 26px;
+      background: #ff7a68;
+      border: none;
+      border-radius: 12px;
+      padding: 14px;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      color: #1b0c36;
+      transition: 0.25s;
+    }
+
+    .btn:hover { transform: translateY(-1px); box-shadow: 0 8px 20px rgba(255,122,104,0.3); }
+
+    .circle1, .circle2{
+      position: absolute;
+      border: 20px solid rgba(255, 122, 104, 0.6);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .circle1 { width: 400px; height: 500px; bottom: -100px; left: -130px; }
+    .circle2 { width: 560px; height: 450px; bottom: -290px; left: 40px; border-color: rgba(255,122,104,0.35); }
+  </style>
+</head>
+<body>
+
+  <div class="circle1"></div>
+  <div class="circle2"></div>
+
+  <div class="container">
+
+    <div class="logo">
+      <div class="logo-icon"><img src="Снимок экрана 2026-02-12 в 11.01.45.png" alt=dfghjkl width="20px" height="20px"></div>
+      Coding Conf
+    </div>
+
+    <h1 style="font-size: 25px;">Your Journey to Coding Conf</h1>
+    <h1 style="font-size: 25px;"> 2025 Starts Here!</h1>
+    <p class="subtitle">Secure your spot at next year's biggest coding conference.</p>
+
+    <form class="form">
+
+      <label>Upload Avatar</label>
+      <div class="upload">
+        <img src="PHOTO-2026-02-12-09-56-40.jpg" style="width: 50px; height: 50px; border-radius: 10px;" />
+        <br />
+        <br />
+        <p style="color: #bdb7ff;">Drag and drop or click to upload</p>
+      </div>
+      <small style="color:darkgray; margin-right: 160px; font-size: 10px;">©️Upload your photo (JPG or PNG, max size: 500KB).</small>
+
+      <label style="color: #fff;">Full Name</label>
+      <input type="text" />
+
+      <label  style="color: #fff;">Email Address</label>
+      <input type="email" placeholder="example@email.com" />
+
+      <label  style="color: #fff;">GitHub Username</label>
+      <input type="text" placeholder="@yourusername" />
+
+      <button class="btn">Generate My Ticket</button>
+
+    </form>
+
+  </div>
+
+</body>
+</html>
